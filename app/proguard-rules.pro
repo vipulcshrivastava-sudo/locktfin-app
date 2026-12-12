@@ -1,0 +1,5 @@
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
+-keep class com.vipul.locktfin.data.** { *; }
+-keepclassmembers class com.vipul.locktfin.data.** { *; }
+-dontwarn kotlinx.serialization.**
